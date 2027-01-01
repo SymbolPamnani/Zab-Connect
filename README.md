@@ -114,13 +114,15 @@ Recordings are saved in the `recordings` folder. The first run downloads large i
 
 | Role | Email | Teaches or class |
 |---|---|---|
-| Teacher | `demo.muqtadir@lrk.szabist.edu.pk` | Artificial Intelligence, consultation hours Monday |
-| Teacher | `demo.soomro@lrk.szabist.edu.pk` | Computer Networks, Tuesday |
+| Teacher | `muqtadir@lrk.szabist.edu.pk` | Artificial Intelligence, consultation hours Monday |
+| Teacher | `aakash@lrk.szabist.edu.pk` | Computer Networks, Tuesday |
 | Teacher | `demo.sana@lrk.szabist.edu.pk` | Software Engineering, Wednesday |
 | Teacher | `demo.mubeen@lrk.szabist.edu.pk` | COAL Lab, Thursday |
-| Students | `00000001@lrk.szabist.edu.pk` to `00000010@lrk.szabist.edu.pk` | BSCS7 B |
+| Student | `2312184@lrk.szabist.edu.pk` | BSCS7 B |
+| Student | `2312152@lrk.szabist.edu.pk` | BSCS7 B |
+| Admin | `symbolrani@lrk.szabist.edu.pk` | All Departments |
 
-Consultation hours are 14:00 to 16:00. Remove all demo data with:
+Consultation hours are set according to the teachers need.
 
 ```
 python manage.py seed_demo --remove
@@ -171,12 +173,6 @@ Working and tested by the automated tests: accounts, teacher directory, access r
 Live classes and recording are built but need Docker, and have only been tested at the server level so far.
 
 Not built yet: automatic lecture transcription, transcript translation, scheduled deadline reminders, and the optional message chat outside live classes.
-
-## Notes before deploying
-
-- Change `SECRET_KEY`, the LiveKit key and secret, and set `DEBUG=0`.
-- Serve the frontend with `npm run build` behind a real web server.
-- Recordings and uploads are stored on the server's disk. They are never pushed to GitHub.
 
 ## Author
 
