@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Local data: never commit these (accounts, passwords, uploads, recordings)
+db.sqlite3
+media/
+recordings/*
+!recordings/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.zip

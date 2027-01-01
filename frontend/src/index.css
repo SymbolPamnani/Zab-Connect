@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme { --color-zab: #0C4CA3; }
+@layer components {
+  .btn { @apply bg-zab text-white font-semibold rounded-md px-4 py-2 cursor-pointer; }
+  .input { @apply border border-slate-400 rounded-md px-3 py-2 w-full; }
+  .card { @apply border border-blue-100 rounded-lg p-5; }
+  .title { @apply text-zab text-lg font-bold mb-2; }
+}
+@layer components {
+  .btn-outline { @apply border border-zab text-zab bg-white font-semibold rounded-md px-4 py-2 cursor-pointer; }
+}
